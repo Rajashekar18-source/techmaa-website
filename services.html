@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Services | TechMaa AI</title>
+
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+<style>
+  body { font-family: Inter, system-ui, sans-serif; }
+</style>
+</head>
+
+<body class="bg-slate-50 text-slate-800">
+
+<!-- HERO -->
+<section class="bg-gradient-to-r from-slate-900 to-slate-800 text-white">
+  <div class="max-w-6xl mx-auto px-6 py-24 text-center">
+    <h1 class="text-5xl font-extrabold mb-4">Our Services</h1>
+    <p class="text-slate-300 max-w-3xl mx-auto">
+      AI-first engineering solutions designed for scale, speed, and impact.
+    </p>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="py-20">
+<div class="max-w-6xl mx-auto px-6">
+
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
+
+<!-- CARD -->
+<div class="group relative bg-white rounded-2xl p-8 shadow-md hover:shadow-xl transition-all">
+
+  <div class="w-14 h-14 flex items-center justify-center rounded-xl bg-cyan-100 text-cyan-600 text-2xl mb-5">
+    <i class="fas fa-compass"></i>
+  </div>
+
+  <h3 class="text-2xl font-bold mb-3">Strategy & Advisory</h3>
+  <p class="text-slate-600 mb-4">
+    Data-driven AI strategy aligned with business outcomes.
+  </p>
+
+  <!-- EXPAND -->
+  <button onclick="toggleExpand(this)"
+    class="text-cyan-600 font-semibold flex items-center gap-2">
+    Learn more <i class="fas fa-chevron-down text-sm"></i>
+  </button>
+
+  <div class="hidden mt-4 text-sm text-slate-600 expand-content">
+    AI adoption roadmap, HR enablement, governance frameworks,
+    leadership alignment, and transformation execution.
+  </div>
+
+  <!-- HOVER ACTIONS -->
+  <div class="absolute inset-0 bg-white/95 backdrop-blur
+    opacity-0 group-hover:opacity-100 transition flex flex-col
+    justify-center items-center gap-4 rounded-2xl">
+
+    <button onclick="openModal('HR Consultation')"
+      class="px-6 py-3 rounded-xl bg-cyan-600 hover:bg-cyan-700 text-white font-semibold w-56">
+      Consult with HR
+    </button>
+
+    <button onclick="openModal('Support Team')"
+      class="px-6 py-3 rounded-xl border border-slate-300 hover:bg-slate-100 w-56">
+      Contact Support
+    </button>
+  </div>
+
+</div>
+
+<!-- CARD -->
+<div class="group relative bg-white rounded-2xl p-8 shadow-md hover:shadow-xl transition-all">
+
+  <div class="w-14 h-14 flex items-center justify-center rounded-xl bg-indigo-100 text-indigo-600 text-2xl mb-5">
+    <i class="fas fa-code"></i>
+  </div>
+
+  <h3 class="text-2xl font-bold mb-3">Web Development</h3>
+  <p class="text-slate-600 mb-4">
+    Scalable, secure, high-performance applications.
+  </p>
+
+  <button onclick="toggleExpand(this)"
+    class="text-indigo-600 font-semibold flex items-center gap-2">
+    Learn more <i class="fas fa-chevron-down text-sm"></i>
+  </button>
+
+  <div class="hidden mt-4 text-sm text-slate-600 expand-content">
+    Custom UI/UX, backend APIs, SEO, performance optimization,
+    cloud-ready and enterprise security.
+  </div>
+
+  <div class="absolute inset-0 bg-white/95 backdrop-blur
+    opacity-0 group-hover:opacity-100 transition flex flex-col
+    justify-center items-center gap-4 rounded-2xl">
+
+    <button onclick="openModal('HR Consultation')"
+      class="px-6 py-3 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white font-semibold w-56">
+      Consult with HR
+    </button>
+
+    <button onclick="openModal('Support Team')"
+      class="px-6 py-3 rounded-xl border border-slate-300 hover:bg-slate-100 w-56">
+      Contact Support
+    </button>
+  </div>
+
+</div>
+
+<!-- CARD -->
+<div class="group relative bg-white rounded-2xl p-8 shadow-md hover:shadow-xl transition-all">
+
+  <div class="w-14 h-14 flex items-center justify-center rounded-xl bg-emerald-100 text-emerald-600 text-2xl mb-5">
+    <i class="fas fa-robot"></i>
+  </div>
+
+  <h3 class="text-2xl font-bold mb-3">Generative AI</h3>
+  <p class="text-slate-600 mb-4">
+    AI agents, automation & intelligent workflows.
+  </p>
+
+  <button onclick="toggleExpand(this)"
+    class="text-emerald-600 font-semibold flex items-center gap-2">
+    Learn more <i class="fas fa-chevron-down text-sm"></i>
+  </button>
+
+  <div class="hidden mt-4 text-sm text-slate-600 expand-content">
+    Custom LLMs, chatbots, AI copilots, content engines,
+    workflow automation & system integration.
+  </div>
+
+  <div class="absolute inset-0 bg-white/95 backdrop-blur
+    opacity-0 group-hover:opacity-100 transition flex flex-col
+    justify-center items-center gap-4 rounded-2xl">
+
+    <button onclick="openModal('HR Consultation')"
+      class="px-6 py-3 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-semibold w-56">
+      Consult with HR
+    </button>
+
+    <button onclick="openModal('Support Team')"
+      class="px-6 py-3 rounded-xl border border-slate-300 hover:bg-slate-100 w-56">
+      Contact Support
+    </button>
+  </div>
+
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- MODAL -->
+<div id="modal" class="fixed inset-0 bg-black/60 hidden items-center justify-center z-50">
+  <div class="bg-white rounded-2xl p-6 w-full max-w-md relative">
+    <button onclick="closeModal()" class="absolute top-3 right-4 text-xl">&times;</button>
+    <h3 id="modalTitle" class="text-2xl font-bold mb-4"></h3>
+    <form class="space-y-4">
+      <input class="w-full p-3 border rounded-lg" placeholder="Name" required>
+      <input class="w-full p-3 border rounded-lg" placeholder="Email" required>
+      <textarea class="w-full p-3 border rounded-lg" rows="4" placeholder="Message"></textarea>
+      <button class="w-full bg-slate-900 text-white py-3 rounded-xl">
+        Submit
+      </button>
+    </form>
+  </div>
+</div>
+
+<script>
+function toggleExpand(btn) {
+  const content = btn.nextElementSibling;
+  content.classList.toggle("hidden");
+}
+
+function openModal(type) {
+  document.getElementById("modalTitle").innerText =
+    type === "HR Consultation" ? "Consult with HR" : "Contact Support Team";
+  document.getElementById("modal").classList.remove("hidden");
+  document.getElementById("modal").classList.add("flex");
+}
+
+function closeModal() {
+  document.getElementById("modal").classList.add("hidden");
+  document.getElementById("modal").classList.remove("flex");
+}
+</script>
+
+</body>
+</html>
